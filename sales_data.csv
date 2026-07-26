@@ -1,0 +1,651 @@
+Date,Product,Category,Region,Salesperson,Quantity,Unit_Price,Revenue
+2025-07-01,Desk Lamp,Office,Central,L. Garcia,5,23.67,118.35
+2025-07-01,Monitor 27in,Electronics,East,A. Rao,11,213.15,2344.65
+2025-07-02,Standing Desk,Office,West,M. Okafor,5,363.12,1815.6
+2025-07-04,USB-C Hub,Electronics,West,A. Rao,3,34.28,102.84
+2025-07-05,Mechanical Keyboard,Electronics,South,L. Garcia,2,83.42,166.84
+2025-07-05,Desk Lamp,Office,East,M. Okafor,10,24.95,249.5
+2025-07-05,Whiteboard,Office,West,T. Nguyen,3,55.84,167.52
+2025-07-05,Whiteboard,Office,West,T. Nguyen,6,61.56,369.36
+2025-07-06,Pen Pack (12ct),Stationery,Central,R. Kowalski,12,7.95,95.4
+2025-07-06,Webcam HD,Electronics,West,S. Patel,4,41.9,167.6
+2025-07-06,USB-C Hub,Electronics,Central,L. Garcia,8,36.01,288.08
+2025-07-08,Mechanical Keyboard,Electronics,West,S. Patel,4,75.32,301.28
+2025-07-08,Ergonomic Chair,Office,North,J. Chen,4,188.35,753.4
+2025-07-08,Laptop Stand,Office,North,T. Nguyen,4,31.34,125.36
+2025-07-09,Mechanical Keyboard,Electronics,South,M. Okafor,5,75.9,379.5
+2025-07-09,Webcam HD,Electronics,East,A. Rao,12,43.01,516.12
+2025-07-10,Noise-Cancelling Headphones,Electronics,West,T. Nguyen,6,146.16,876.96
+2025-07-11,Notebook Set,Stationery,South,A. Rao,9,12.34,111.06
+2025-07-11,Standing Desk,Office,West,M. Okafor,8,323.06,2584.48
+2025-07-12,Mechanical Keyboard,Electronics,South,J. Chen,7,78.85,551.95
+2025-07-12,Standing Desk,Office,South,L. Garcia,5,358.12,1790.6
+2025-07-12,Desk Lamp,Office,Central,S. Patel,8,25.18,201.44
+2025-07-13,Wireless Mouse,Electronics,Central,R. Kowalski,4,20.95,83.8
+2025-07-14,Mechanical Keyboard,Electronics,Central,L. Garcia,6,79.35,476.1
+2025-07-15,Mechanical Keyboard,Electronics,East,A. Rao,5,75.45,377.25
+2025-07-15,Noise-Cancelling Headphones,Electronics,South,M. Okafor,6,141.54,849.24
+2025-07-15,Pen Pack (12ct),Stationery,South,M. Okafor,10,8.7,87.0
+2025-07-16,Laptop Stand,Office,Central,J. Chen,4,30.86,123.44
+2025-07-17,Desk Lamp,Office,South,R. Kowalski,4,24.74,98.96
+2025-07-17,Noise-Cancelling Headphones,Electronics,North,S. Patel,5,144.79,723.95
+2025-07-19,Desk Organizer,Stationery,South,S. Patel,6,15.92,95.52
+2025-07-21,Monitor 27in,Electronics,West,M. Okafor,3,215.85,647.55
+2025-07-21,Desk Organizer,Stationery,Central,T. Nguyen,2,15.1,30.2
+2025-07-21,Backpack,Accessories,West,L. Garcia,1,57.37,57.37
+2025-07-22,Ergonomic Chair,Office,East,A. Rao,9,184.41,1659.69
+2025-07-23,Desk Organizer,Stationery,West,M. Okafor,1,15.22,15.22
+2025-07-24,Backpack,Accessories,East,L. Garcia,2,55.48,110.96
+2025-07-25,Desk Organizer,Stationery,North,R. Kowalski,11,15.4,169.4
+2025-07-26,Webcam HD,Electronics,North,S. Patel,4,46.77,187.08
+2025-07-28,Pen Pack (12ct),Stationery,North,A. Rao,11,8.91,98.01
+2025-07-28,Standing Desk,Office,West,A. Rao,9,338.05,3042.45
+2025-07-28,Monitor 27in,Electronics,North,J. Chen,4,216.54,866.16
+2025-07-29,Desk Lamp,Office,South,J. Chen,6,24.21,145.26
+2025-07-29,Wireless Mouse,Electronics,South,R. Kowalski,4,19.17,76.68
+2025-07-30,Laptop Stand,Office,North,T. Nguyen,10,31.28,312.8
+2025-07-31,Backpack,Accessories,West,A. Rao,2,57.64,115.28
+2025-08-01,Whiteboard,Office,Central,M. Okafor,3,59.24,177.72
+2025-08-01,Desk Organizer,Stationery,South,L. Garcia,9,16.59,149.31
+2025-08-01,Webcam HD,Electronics,South,T. Nguyen,10,46.55,465.5
+2025-08-02,Noise-Cancelling Headphones,Electronics,Central,L. Garcia,8,153.16,1225.28
+2025-08-04,Desk Lamp,Office,North,A. Rao,1,25.62,25.62
+2025-08-05,Laptop Stand,Office,East,J. Chen,11,30.26,332.86
+2025-08-06,Whiteboard,Office,North,A. Rao,11,55.65,612.15
+2025-08-07,Noise-Cancelling Headphones,Electronics,Central,J. Chen,7,155.27,1086.89
+2025-08-07,Noise-Cancelling Headphones,Electronics,West,A. Rao,3,155.51,466.53
+2025-08-07,Noise-Cancelling Headphones,Electronics,East,J. Chen,8,151.25,1210.0
+2025-08-07,Wireless Mouse,Electronics,North,L. Garcia,7,19.29,135.03
+2025-08-07,Wireless Mouse,Electronics,East,J. Chen,10,18.57,185.7
+2025-08-09,Desk Organizer,Stationery,Central,S. Patel,6,15.91,95.46
+2025-08-09,USB-C Hub,Electronics,West,A. Rao,10,32.75,327.5
+2025-08-09,Noise-Cancelling Headphones,Electronics,North,S. Patel,8,147.95,1183.6
+2025-08-10,Ergonomic Chair,Office,West,J. Chen,8,190.0,1520.0
+2025-08-12,Whiteboard,Office,Central,R. Kowalski,7,55.81,390.67
+2025-08-12,Ergonomic Chair,Office,South,A. Rao,11,196.09,2156.99
+2025-08-13,Laptop Stand,Office,West,L. Garcia,2,29.77,59.54
+2025-08-13,Backpack,Accessories,Central,A. Rao,1,51.7,51.7
+2025-08-13,Webcam HD,Electronics,South,T. Nguyen,11,42.41,466.51
+2025-08-13,Whiteboard,Office,South,L. Garcia,9,62.25,560.25
+2025-08-14,Webcam HD,Electronics,South,M. Okafor,8,41.45,331.6
+2025-08-16,Standing Desk,Office,North,S. Patel,2,355.58,711.16
+2025-08-16,Desk Organizer,Stationery,North,T. Nguyen,2,14.9,29.8
+2025-08-18,Webcam HD,Electronics,East,T. Nguyen,11,43.66,480.26
+2025-08-18,USB-C Hub,Electronics,East,R. Kowalski,7,35.86,251.02
+2025-08-19,Pen Pack (12ct),Stationery,West,S. Patel,7,8.21,57.47
+2025-08-19,Webcam HD,Electronics,Central,L. Garcia,3,42.81,128.43
+2025-08-20,Desk Organizer,Stationery,East,A. Rao,8,15.99,127.92
+2025-08-20,Standing Desk,Office,East,L. Garcia,4,359.13,1436.52
+2025-08-20,Pen Pack (12ct),Stationery,South,S. Patel,8,7.84,62.72
+2025-08-21,Standing Desk,Office,East,J. Chen,5,341.65,1708.25
+2025-08-21,Mechanical Keyboard,Electronics,East,J. Chen,9,75.81,682.29
+2025-08-22,USB-C Hub,Electronics,Central,J. Chen,5,32.62,163.1
+2025-08-22,Monitor 27in,Electronics,East,J. Chen,9,207.74,1869.66
+2025-08-22,Mechanical Keyboard,Electronics,East,J. Chen,6,77.41,464.46
+2025-08-24,Monitor 27in,Electronics,Central,S. Patel,7,208.65,1460.55
+2025-08-24,Ergonomic Chair,Office,East,S. Patel,4,185.34,741.36
+2025-08-25,Notebook Set,Stationery,East,S. Patel,7,12.53,87.71
+2025-08-25,Notebook Set,Stationery,Central,T. Nguyen,1,13.52,13.52
+2025-08-25,Noise-Cancelling Headphones,Electronics,Central,A. Rao,9,142.31,1280.79
+2025-08-25,Standing Desk,Office,East,R. Kowalski,3,361.12,1083.36
+2025-08-28,Noise-Cancelling Headphones,Electronics,South,S. Patel,2,150.62,301.24
+2025-08-28,Backpack,Accessories,Central,J. Chen,10,52.02,520.2
+2025-08-28,Ergonomic Chair,Office,Central,J. Chen,6,194.65,1167.9
+2025-08-29,Pen Pack (12ct),Stationery,West,A. Rao,4,8.61,34.44
+2025-08-29,Noise-Cancelling Headphones,Electronics,East,T. Nguyen,10,149.86,1498.6
+2025-08-30,Monitor 27in,Electronics,Central,T. Nguyen,4,208.39,833.56
+2025-08-30,Monitor 27in,Electronics,West,M. Okafor,1,211.97,211.97
+2025-08-31,Backpack,Accessories,Central,A. Rao,10,52.35,523.5
+2025-08-31,Whiteboard,Office,South,J. Chen,9,62.61,563.49
+2025-09-01,Notebook Set,Stationery,West,R. Kowalski,11,12.87,141.57
+2025-09-02,Backpack,Accessories,East,R. Kowalski,7,51.15,358.05
+2025-09-03,USB-C Hub,Electronics,Central,J. Chen,11,33.87,372.57
+2025-09-03,Webcam HD,Electronics,North,R. Kowalski,10,43.34,433.4
+2025-09-03,Desk Lamp,Office,Central,T. Nguyen,10,25.05,250.5
+2025-09-03,Mechanical Keyboard,Electronics,East,M. Okafor,4,81.69,326.76
+2025-09-04,Wireless Mouse,Electronics,North,M. Okafor,5,19.34,96.7
+2025-09-04,Laptop Stand,Office,West,T. Nguyen,7,30.18,211.26
+2025-09-06,Noise-Cancelling Headphones,Electronics,North,T. Nguyen,2,142.45,284.9
+2025-09-07,Monitor 27in,Electronics,Central,L. Garcia,8,221.48,1771.84
+2025-09-07,Pen Pack (12ct),Stationery,Central,A. Rao,7,7.9,55.3
+2025-09-08,Laptop Stand,Office,Central,T. Nguyen,7,31.35,219.45
+2025-09-09,USB-C Hub,Electronics,South,T. Nguyen,4,33.46,133.84
+2025-09-09,Monitor 27in,Electronics,North,A. Rao,5,210.67,1053.35
+2025-09-10,Whiteboard,Office,Central,A. Rao,2,60.47,120.94
+2025-09-10,Laptop Stand,Office,Central,L. Garcia,8,27.69,221.52
+2025-09-10,Monitor 27in,Electronics,West,M. Okafor,2,219.25,438.5
+2025-09-11,Mechanical Keyboard,Electronics,East,L. Garcia,1,75.32,75.32
+2025-09-11,Whiteboard,Office,North,T. Nguyen,11,62.77,690.47
+2025-09-11,Notebook Set,Stationery,West,S. Patel,11,12.4,136.4
+2025-09-12,Standing Desk,Office,North,S. Patel,11,365.09,4015.99
+2025-09-12,Desk Organizer,Stationery,West,A. Rao,10,16.12,161.2
+2025-09-12,Pen Pack (12ct),Stationery,East,M. Okafor,9,8.06,72.54
+2025-09-14,Monitor 27in,Electronics,South,J. Chen,10,202.47,2024.7
+2025-09-15,Noise-Cancelling Headphones,Electronics,East,L. Garcia,9,147.43,1326.87
+2025-09-15,Webcam HD,Electronics,West,A. Rao,12,44.96,539.52
+2025-09-15,Desk Lamp,Office,Central,S. Patel,7,23.59,165.13
+2025-09-16,Wireless Mouse,Electronics,East,T. Nguyen,8,18.66,149.28
+2025-09-16,Wireless Mouse,Electronics,East,A. Rao,4,19.71,78.84
+2025-09-17,Standing Desk,Office,East,L. Garcia,3,354.37,1063.11
+2025-09-17,USB-C Hub,Electronics,Central,M. Okafor,11,34.54,379.94
+2025-09-17,Noise-Cancelling Headphones,Electronics,East,S. Patel,12,157.27,1887.24
+2025-09-17,Laptop Stand,Office,Central,R. Kowalski,6,28.49,170.94
+2025-09-17,Standing Desk,Office,South,T. Nguyen,12,356.65,4279.8
+2025-09-18,Pen Pack (12ct),Stationery,North,M. Okafor,8,8.07,64.56
+2025-09-18,Webcam HD,Electronics,North,M. Okafor,6,43.69,262.14
+2025-09-19,Noise-Cancelling Headphones,Electronics,East,L. Garcia,1,156.59,156.59
+2025-09-19,Noise-Cancelling Headphones,Electronics,Central,R. Kowalski,9,151.71,1365.39
+2025-09-20,Whiteboard,Office,South,J. Chen,7,57.84,404.88
+2025-09-20,Monitor 27in,Electronics,North,R. Kowalski,12,205.48,2465.76
+2025-09-20,Noise-Cancelling Headphones,Electronics,East,S. Patel,9,147.09,1323.81
+2025-09-21,Webcam HD,Electronics,Central,M. Okafor,9,46.77,420.93
+2025-09-21,Ergonomic Chair,Office,East,T. Nguyen,7,190.92,1336.44
+2025-09-22,Monitor 27in,Electronics,North,J. Chen,3,227.6,682.8
+2025-09-22,Whiteboard,Office,South,A. Rao,8,60.25,482.0
+2025-09-23,Desk Lamp,Office,East,T. Nguyen,8,26.13,209.04
+2025-09-23,Whiteboard,Office,East,T. Nguyen,8,55.53,444.24
+2025-09-24,Whiteboard,Office,North,M. Okafor,5,62.24,311.2
+2025-09-24,Noise-Cancelling Headphones,Electronics,East,R. Kowalski,5,140.73,703.65
+2025-09-24,Mechanical Keyboard,Electronics,South,M. Okafor,10,73.91,739.1
+2025-09-26,Monitor 27in,Electronics,East,A. Rao,10,215.55,2155.5
+2025-09-28,Notebook Set,Stationery,Central,R. Kowalski,10,12.46,124.6
+2025-09-28,Mechanical Keyboard,Electronics,Central,T. Nguyen,10,82.65,826.5
+2025-09-30,Webcam HD,Electronics,East,R. Kowalski,2,46.49,92.98
+2025-10-01,Notebook Set,Stationery,West,A. Rao,7,13.02,91.14
+2025-10-01,Desk Lamp,Office,East,M. Okafor,12,25.47,305.64
+2025-10-01,Webcam HD,Electronics,North,M. Okafor,5,43.28,216.4
+2025-10-02,Monitor 27in,Electronics,West,A. Rao,3,204.2,612.6
+2025-10-02,Ergonomic Chair,Office,West,S. Patel,12,177.35,2128.2
+2025-10-04,Mechanical Keyboard,Electronics,South,S. Patel,10,74.3,743.0
+2025-10-04,Noise-Cancelling Headphones,Electronics,Central,M. Okafor,12,147.69,1772.28
+2025-10-04,Noise-Cancelling Headphones,Electronics,Central,A. Rao,9,145.54,1309.86
+2025-10-06,Wireless Mouse,Electronics,Central,L. Garcia,5,19.37,96.85
+2025-10-07,Laptop Stand,Office,West,J. Chen,9,29.34,264.06
+2025-10-08,Ergonomic Chair,Office,West,S. Patel,11,197.15,2168.65
+2025-10-08,Ergonomic Chair,Office,West,L. Garcia,9,180.97,1628.73
+2025-10-09,Noise-Cancelling Headphones,Electronics,North,S. Patel,2,140.63,281.26
+2025-10-10,Standing Desk,Office,South,M. Okafor,2,345.79,691.58
+2025-10-11,Monitor 27in,Electronics,East,A. Rao,10,206.35,2063.5
+2025-10-12,Desk Organizer,Stationery,Central,T. Nguyen,9,15.27,137.43
+2025-10-13,Ergonomic Chair,Office,East,T. Nguyen,10,177.41,1774.1
+2025-10-13,Standing Desk,Office,West,R. Kowalski,9,356.24,3206.16
+2025-10-14,Mechanical Keyboard,Electronics,West,L. Garcia,2,79.77,159.54
+2025-10-14,Webcam HD,Electronics,North,J. Chen,4,43.86,175.44
+2025-10-15,Pen Pack (12ct),Stationery,North,J. Chen,4,8.11,32.44
+2025-10-15,Notebook Set,Stationery,West,A. Rao,3,13.22,39.66
+2025-10-16,Pen Pack (12ct),Stationery,East,R. Kowalski,4,8.56,34.24
+2025-10-16,Noise-Cancelling Headphones,Electronics,North,R. Kowalski,5,154.2,771.0
+2025-10-17,Backpack,Accessories,West,M. Okafor,12,56.94,683.28
+2025-10-18,Desk Organizer,Stationery,South,S. Patel,7,16.59,116.13
+2025-10-18,Mechanical Keyboard,Electronics,Central,S. Patel,7,77.83,544.81
+2025-10-19,Whiteboard,Office,Central,R. Kowalski,8,57.35,458.8
+2025-10-20,Standing Desk,Office,South,M. Okafor,2,354.47,708.94
+2025-10-21,Noise-Cancelling Headphones,Electronics,North,R. Kowalski,10,143.42,1434.2
+2025-10-22,Desk Organizer,Stationery,North,S. Patel,8,16.55,132.4
+2025-10-24,Desk Organizer,Stationery,West,R. Kowalski,11,16.22,178.42
+2025-10-25,Ergonomic Chair,Office,Central,J. Chen,3,181.31,543.93
+2025-10-25,Whiteboard,Office,South,L. Garcia,1,59.74,59.74
+2025-10-26,Webcam HD,Electronics,East,A. Rao,9,46.28,416.52
+2025-10-28,Noise-Cancelling Headphones,Electronics,Central,M. Okafor,1,150.07,150.07
+2025-10-28,Wireless Mouse,Electronics,West,A. Rao,2,19.46,38.92
+2025-10-28,Webcam HD,Electronics,North,M. Okafor,6,45.12,270.72
+2025-10-29,Pen Pack (12ct),Stationery,South,J. Chen,5,8.07,40.35
+2025-10-30,Noise-Cancelling Headphones,Electronics,West,J. Chen,10,143.55,1435.5
+2025-10-31,USB-C Hub,Electronics,Central,J. Chen,8,34.74,277.92
+2025-10-31,USB-C Hub,Electronics,North,S. Patel,9,32.08,288.72
+2025-10-31,Notebook Set,Stationery,West,A. Rao,7,12.35,86.45
+2025-10-31,Webcam HD,Electronics,West,S. Patel,6,45.94,275.64
+2025-11-01,Noise-Cancelling Headphones,Electronics,West,T. Nguyen,10,140.78,1407.8
+2025-11-01,Whiteboard,Office,North,L. Garcia,3,57.46,172.38
+2025-11-01,Whiteboard,Office,Central,T. Nguyen,11,60.09,660.99
+2025-11-01,Desk Organizer,Stationery,South,R. Kowalski,4,15.34,61.36
+2025-11-02,Noise-Cancelling Headphones,Electronics,South,L. Garcia,9,140.81,1267.29
+2025-11-02,Wireless Mouse,Electronics,South,T. Nguyen,11,20.74,228.14
+2025-11-02,Ergonomic Chair,Office,West,M. Okafor,7,180.77,1265.39
+2025-11-02,Webcam HD,Electronics,East,L. Garcia,3,44.63,133.89
+2025-11-03,Monitor 27in,Electronics,West,A. Rao,11,214.0,2354.0
+2025-11-03,Noise-Cancelling Headphones,Electronics,East,M. Okafor,9,150.75,1356.75
+2025-11-04,USB-C Hub,Electronics,West,R. Kowalski,2,31.97,63.94
+2025-11-04,Pen Pack (12ct),Stationery,North,L. Garcia,10,8.78,87.8
+2025-11-05,Pen Pack (12ct),Stationery,Central,A. Rao,11,8.21,90.31
+2025-11-06,Laptop Stand,Office,Central,L. Garcia,12,30.03,360.36
+2025-11-07,Ergonomic Chair,Office,West,R. Kowalski,2,197.72,395.44
+2025-11-07,Whiteboard,Office,North,M. Okafor,1,57.98,57.98
+2025-11-07,Wireless Mouse,Electronics,East,R. Kowalski,11,18.89,207.79
+2025-11-07,Desk Organizer,Stationery,West,A. Rao,6,15.27,91.62
+2025-11-07,Pen Pack (12ct),Stationery,West,A. Rao,3,8.61,25.83
+2025-11-08,Wireless Mouse,Electronics,Central,R. Kowalski,12,19.52,234.24
+2025-11-08,Noise-Cancelling Headphones,Electronics,West,M. Okafor,5,150.99,754.95
+2025-11-08,Ergonomic Chair,Office,West,A. Rao,3,190.76,572.28
+2025-11-10,Monitor 27in,Electronics,East,R. Kowalski,4,226.41,905.64
+2025-11-10,Ergonomic Chair,Office,East,L. Garcia,5,195.51,977.55
+2025-11-10,USB-C Hub,Electronics,East,T. Nguyen,6,32.31,193.86
+2025-11-12,USB-C Hub,Electronics,West,L. Garcia,12,33.72,404.64
+2025-11-12,Monitor 27in,Electronics,South,L. Garcia,5,222.53,1112.65
+2025-11-13,USB-C Hub,Electronics,Central,M. Okafor,4,35.08,140.32
+2025-11-13,Webcam HD,Electronics,South,L. Garcia,10,43.88,438.8
+2025-11-13,Standing Desk,Office,East,S. Patel,3,351.55,1054.65
+2025-11-13,Ergonomic Chair,Office,North,R. Kowalski,10,190.9,1909.0
+2025-11-13,Wireless Mouse,Electronics,Central,A. Rao,3,20.32,60.96
+2025-11-14,Monitor 27in,Electronics,East,S. Patel,11,212.12,2333.32
+2025-11-15,Ergonomic Chair,Office,Central,J. Chen,5,182.18,910.9
+2025-11-17,USB-C Hub,Electronics,Central,J. Chen,2,34.5,69.0
+2025-11-18,Wireless Mouse,Electronics,South,T. Nguyen,1,19.83,19.83
+2025-11-18,Notebook Set,Stationery,North,M. Okafor,1,12.55,12.55
+2025-11-19,Wireless Mouse,Electronics,South,T. Nguyen,1,19.26,19.26
+2025-11-19,Laptop Stand,Office,North,R. Kowalski,12,30.58,366.96
+2025-11-19,Standing Desk,Office,North,M. Okafor,5,343.05,1715.25
+2025-11-20,Noise-Cancelling Headphones,Electronics,North,S. Patel,4,155.04,620.16
+2025-11-20,Monitor 27in,Electronics,North,L. Garcia,12,225.52,2706.24
+2025-11-20,Mechanical Keyboard,Electronics,South,R. Kowalski,5,74.41,372.05
+2025-11-21,Mechanical Keyboard,Electronics,Central,S. Patel,1,83.17,83.17
+2025-11-22,Monitor 27in,Electronics,West,J. Chen,7,216.77,1517.39
+2025-11-24,Laptop Stand,Office,Central,A. Rao,5,28.9,144.5
+2025-11-24,Whiteboard,Office,South,R. Kowalski,8,56.75,454.0
+2025-11-24,Standing Desk,Office,West,M. Okafor,3,355.97,1067.91
+2025-11-24,Pen Pack (12ct),Stationery,West,S. Patel,12,8.37,100.44
+2025-11-25,Whiteboard,Office,West,A. Rao,5,60.67,303.35
+2025-11-25,Laptop Stand,Office,South,S. Patel,5,28.07,140.35
+2025-11-25,Ergonomic Chair,Office,North,T. Nguyen,5,189.75,948.75
+2025-11-27,Webcam HD,Electronics,West,S. Patel,12,43.0,516.0
+2025-11-27,Desk Lamp,Office,Central,T. Nguyen,10,23.86,238.6
+2025-11-28,Laptop Stand,Office,North,M. Okafor,1,30.68,30.68
+2025-11-29,Ergonomic Chair,Office,South,J. Chen,12,184.09,2209.08
+2025-11-29,Desk Organizer,Stationery,Central,R. Kowalski,2,15.77,31.54
+2025-11-29,Ergonomic Chair,Office,South,S. Patel,10,179.31,1793.1
+2025-11-29,Standing Desk,Office,South,M. Okafor,2,326.35,652.7
+2025-11-30,Desk Organizer,Stationery,West,R. Kowalski,10,15.92,159.2
+2025-11-30,Monitor 27in,Electronics,West,M. Okafor,5,222.55,1112.75
+2025-12-01,Pen Pack (12ct),Stationery,West,R. Kowalski,7,8.58,60.06
+2025-12-01,USB-C Hub,Electronics,West,T. Nguyen,10,32.82,328.2
+2025-12-02,Laptop Stand,Office,North,J. Chen,7,30.92,216.44
+2025-12-02,Pen Pack (12ct),Stationery,North,A. Rao,7,7.95,55.65
+2025-12-02,Desk Lamp,Office,South,S. Patel,8,23.46,187.68
+2025-12-02,USB-C Hub,Electronics,East,M. Okafor,5,32.16,160.8
+2025-12-03,Whiteboard,Office,Central,L. Garcia,7,62.54,437.78
+2025-12-03,Noise-Cancelling Headphones,Electronics,Central,J. Chen,2,139.89,279.78
+2025-12-03,USB-C Hub,Electronics,South,M. Okafor,3,33.19,99.57
+2025-12-04,Desk Organizer,Stationery,South,S. Patel,4,15.17,60.68
+2025-12-04,Desk Lamp,Office,South,M. Okafor,4,23.38,93.52
+2025-12-04,Notebook Set,Stationery,North,R. Kowalski,10,12.05,120.5
+2025-12-06,Pen Pack (12ct),Stationery,East,L. Garcia,7,8.18,57.26
+2025-12-06,Webcam HD,Electronics,Central,S. Patel,7,47.19,330.33
+2025-12-06,Standing Desk,Office,Central,S. Patel,12,353.7,4244.4
+2025-12-07,Ergonomic Chair,Office,Central,S. Patel,8,193.15,1545.2
+2025-12-09,Standing Desk,Office,Central,T. Nguyen,5,324.08,1620.4
+2025-12-09,Laptop Stand,Office,West,J. Chen,11,29.54,324.94
+2025-12-09,Backpack,Accessories,East,J. Chen,5,52.05,260.25
+2025-12-09,Backpack,Accessories,Central,L. Garcia,2,50.66,101.32
+2025-12-09,Backpack,Accessories,East,M. Okafor,7,55.6,389.2
+2025-12-10,Monitor 27in,Electronics,Central,S. Patel,8,219.91,1759.28
+2025-12-10,Whiteboard,Office,West,S. Patel,8,60.69,485.52
+2025-12-10,USB-C Hub,Electronics,Central,S. Patel,7,35.6,249.2
+2025-12-11,Backpack,Accessories,West,A. Rao,4,53.24,212.96
+2025-12-11,Desk Lamp,Office,North,L. Garcia,2,24.85,49.7
+2025-12-12,Notebook Set,Stationery,East,J. Chen,12,12.29,147.48
+2025-12-12,Desk Organizer,Stationery,West,S. Patel,4,16.29,65.16
+2025-12-13,Desk Organizer,Stationery,North,M. Okafor,4,16.44,65.76
+2025-12-13,Notebook Set,Stationery,South,T. Nguyen,5,11.99,59.95
+2025-12-14,Desk Organizer,Stationery,North,R. Kowalski,1,15.19,15.19
+2025-12-14,Standing Desk,Office,West,L. Garcia,10,345.15,3451.5
+2025-12-14,Desk Organizer,Stationery,West,S. Patel,7,14.74,103.18
+2025-12-15,Laptop Stand,Office,West,M. Okafor,8,28.87,230.96
+2025-12-15,Backpack,Accessories,South,R. Kowalski,10,55.75,557.5
+2025-12-15,Mechanical Keyboard,Electronics,South,J. Chen,7,80.55,563.85
+2025-12-16,Desk Lamp,Office,East,M. Okafor,2,26.13,52.26
+2025-12-16,Desk Organizer,Stationery,West,M. Okafor,11,16.5,181.5
+2025-12-17,Mechanical Keyboard,Electronics,West,J. Chen,9,76.07,684.63
+2025-12-17,Notebook Set,Stationery,North,J. Chen,2,13.46,26.92
+2025-12-18,Monitor 27in,Electronics,South,M. Okafor,7,225.33,1577.31
+2025-12-18,Laptop Stand,Office,South,A. Rao,3,30.66,91.98
+2025-12-18,Monitor 27in,Electronics,North,L. Garcia,3,204.58,613.74
+2025-12-18,USB-C Hub,Electronics,East,R. Kowalski,1,33.32,33.32
+2025-12-18,Monitor 27in,Electronics,South,L. Garcia,8,217.24,1737.92
+2025-12-18,Desk Organizer,Stationery,East,S. Patel,10,15.5,155.0
+2025-12-19,Standing Desk,Office,South,M. Okafor,11,365.28,4018.08
+2025-12-20,Mechanical Keyboard,Electronics,East,R. Kowalski,2,77.54,155.08
+2025-12-20,Pen Pack (12ct),Stationery,South,R. Kowalski,11,8.7,95.7
+2025-12-20,Monitor 27in,Electronics,South,J. Chen,5,218.63,1093.15
+2025-12-21,Monitor 27in,Electronics,North,J. Chen,2,215.78,431.56
+2025-12-21,Webcam HD,Electronics,South,L. Garcia,6,45.82,274.92
+2025-12-23,Laptop Stand,Office,East,L. Garcia,11,30.06,330.66
+2025-12-23,Pen Pack (12ct),Stationery,South,T. Nguyen,2,8.57,17.14
+2025-12-24,Notebook Set,Stationery,West,L. Garcia,5,13.31,66.55
+2025-12-24,Standing Desk,Office,Central,S. Patel,2,333.93,667.86
+2025-12-24,Standing Desk,Office,Central,L. Garcia,3,355.59,1066.77
+2025-12-24,Monitor 27in,Electronics,East,T. Nguyen,3,210.7,632.1
+2025-12-26,Backpack,Accessories,East,M. Okafor,2,56.88,113.76
+2025-12-26,Noise-Cancelling Headphones,Electronics,West,M. Okafor,2,146.53,293.06
+2025-12-27,Laptop Stand,Office,North,R. Kowalski,11,27.86,306.46
+2025-12-27,Desk Organizer,Stationery,West,J. Chen,12,15.98,191.76
+2025-12-27,Webcam HD,Electronics,South,M. Okafor,5,44.89,224.45
+2025-12-27,Whiteboard,Office,South,S. Patel,4,60.09,240.36
+2025-12-28,Laptop Stand,Office,East,T. Nguyen,11,28.33,311.63
+2025-12-28,Laptop Stand,Office,North,L. Garcia,10,29.21,292.1
+2025-12-28,USB-C Hub,Electronics,West,J. Chen,3,34.97,104.91
+2026-01-01,Mechanical Keyboard,Electronics,Central,L. Garcia,9,79.25,713.25
+2026-01-02,Mechanical Keyboard,Electronics,East,A. Rao,11,77.41,851.51
+2026-01-02,Wireless Mouse,Electronics,South,M. Okafor,6,19.19,115.14
+2026-01-02,Webcam HD,Electronics,South,R. Kowalski,4,42.11,168.44
+2026-01-04,Webcam HD,Electronics,West,L. Garcia,1,45.85,45.85
+2026-01-04,Webcam HD,Electronics,West,R. Kowalski,11,42.41,466.51
+2026-01-05,Standing Desk,Office,West,M. Okafor,7,354.8,2483.6
+2026-01-05,Noise-Cancelling Headphones,Electronics,North,A. Rao,9,140.52,1264.68
+2026-01-05,Notebook Set,Stationery,South,T. Nguyen,8,13.64,109.12
+2026-01-06,Ergonomic Chair,Office,North,L. Garcia,4,190.35,761.4
+2026-01-06,Desk Lamp,Office,Central,L. Garcia,12,24.04,288.48
+2026-01-07,Monitor 27in,Electronics,Central,L. Garcia,3,218.3,654.9
+2026-01-07,Backpack,Accessories,East,T. Nguyen,5,53.36,266.8
+2026-01-07,Noise-Cancelling Headphones,Electronics,Central,M. Okafor,2,149.18,298.36
+2026-01-07,Noise-Cancelling Headphones,Electronics,North,L. Garcia,12,139.65,1675.8
+2026-01-08,Laptop Stand,Office,North,R. Kowalski,1,28.83,28.83
+2026-01-08,Standing Desk,Office,South,M. Okafor,8,346.71,2773.68
+2026-01-08,Standing Desk,Office,Central,T. Nguyen,8,356.12,2848.96
+2026-01-09,Standing Desk,Office,Central,T. Nguyen,12,330.08,3960.96
+2026-01-09,Standing Desk,Office,West,A. Rao,3,351.92,1055.76
+2026-01-11,Desk Lamp,Office,South,T. Nguyen,11,25.23,277.53
+2026-01-12,Notebook Set,Stationery,Central,R. Kowalski,8,12.84,102.72
+2026-01-12,Notebook Set,Stationery,East,A. Rao,6,12.92,77.52
+2026-01-12,Desk Organizer,Stationery,North,T. Nguyen,11,16.67,183.37
+2026-01-12,Noise-Cancelling Headphones,Electronics,Central,J. Chen,7,145.32,1017.24
+2026-01-12,Monitor 27in,Electronics,South,A. Rao,3,220.74,662.22
+2026-01-13,Noise-Cancelling Headphones,Electronics,North,R. Kowalski,7,142.75,999.25
+2026-01-13,Notebook Set,Stationery,West,M. Okafor,1,12.97,12.97
+2026-01-13,Backpack,Accessories,North,L. Garcia,3,51.87,155.61
+2026-01-15,Noise-Cancelling Headphones,Electronics,Central,S. Patel,6,151.06,906.36
+2026-01-16,Ergonomic Chair,Office,North,M. Okafor,6,176.5,1059.0
+2026-01-18,Notebook Set,Stationery,North,T. Nguyen,10,13.07,130.7
+2026-01-18,Notebook Set,Stationery,Central,M. Okafor,12,13.37,160.44
+2026-01-19,Pen Pack (12ct),Stationery,South,S. Patel,5,8.62,43.1
+2026-01-20,Desk Lamp,Office,West,A. Rao,4,26.14,104.56
+2026-01-20,Desk Organizer,Stationery,North,S. Patel,12,14.8,177.6
+2026-01-20,Ergonomic Chair,Office,North,A. Rao,11,180.73,1988.03
+2026-01-20,Monitor 27in,Electronics,East,A. Rao,8,207.72,1661.76
+2026-01-20,Ergonomic Chair,Office,West,L. Garcia,5,191.94,959.7
+2026-01-22,Desk Organizer,Stationery,North,M. Okafor,9,14.79,133.11
+2026-01-22,Mechanical Keyboard,Electronics,Central,J. Chen,11,79.17,870.87
+2026-01-22,Mechanical Keyboard,Electronics,East,M. Okafor,8,82.6,660.8
+2026-01-23,Whiteboard,Office,North,J. Chen,6,61.43,368.58
+2026-01-23,Ergonomic Chair,Office,Central,L. Garcia,1,183.72,183.72
+2026-01-24,Standing Desk,Office,North,T. Nguyen,7,346.16,2423.12
+2026-01-25,Pen Pack (12ct),Stationery,South,R. Kowalski,8,8.35,66.8
+2026-01-26,Desk Organizer,Stationery,East,T. Nguyen,10,14.86,148.6
+2026-01-26,Pen Pack (12ct),Stationery,East,J. Chen,8,7.97,63.76
+2026-01-28,Wireless Mouse,Electronics,Central,R. Kowalski,4,19.74,78.96
+2026-01-29,Wireless Mouse,Electronics,West,R. Kowalski,4,20.56,82.24
+2026-01-29,Ergonomic Chair,Office,North,M. Okafor,9,180.44,1623.96
+2026-01-29,Whiteboard,Office,East,T. Nguyen,2,57.63,115.26
+2026-01-30,Backpack,Accessories,North,R. Kowalski,3,57.27,171.81
+2026-01-31,Webcam HD,Electronics,Central,J. Chen,12,45.7,548.4
+2026-01-31,Webcam HD,Electronics,East,T. Nguyen,1,46.03,46.03
+2026-02-01,Desk Lamp,Office,Central,A. Rao,2,24.52,49.04
+2026-02-02,Whiteboard,Office,Central,T. Nguyen,12,62.95,755.4
+2026-02-03,Whiteboard,Office,West,M. Okafor,9,57.77,519.93
+2026-02-04,Noise-Cancelling Headphones,Electronics,South,J. Chen,4,153.55,614.2
+2026-02-05,USB-C Hub,Electronics,East,S. Patel,8,32.56,260.48
+2026-02-05,Desk Organizer,Stationery,Central,L. Garcia,9,16.74,150.66
+2026-02-05,Ergonomic Chair,Office,North,J. Chen,3,179.97,539.91
+2026-02-06,Mechanical Keyboard,Electronics,Central,M. Okafor,11,83.17,914.87
+2026-02-06,Noise-Cancelling Headphones,Electronics,West,A. Rao,9,148.81,1339.29
+2026-02-06,Mechanical Keyboard,Electronics,South,L. Garcia,1,74.62,74.62
+2026-02-08,Desk Lamp,Office,North,A. Rao,11,26.17,287.87
+2026-02-08,Pen Pack (12ct),Stationery,East,R. Kowalski,3,8.08,24.24
+2026-02-09,Desk Organizer,Stationery,Central,S. Patel,2,15.22,30.44
+2026-02-09,Whiteboard,Office,North,S. Patel,4,55.64,222.56
+2026-02-10,Noise-Cancelling Headphones,Electronics,South,M. Okafor,9,148.18,1333.62
+2026-02-10,Laptop Stand,Office,North,J. Chen,9,28.44,255.96
+2026-02-11,Ergonomic Chair,Office,East,R. Kowalski,3,197.6,592.8
+2026-02-11,Mechanical Keyboard,Electronics,North,T. Nguyen,9,83.06,747.54
+2026-02-11,Wireless Mouse,Electronics,South,A. Rao,10,19.34,193.4
+2026-02-11,Mechanical Keyboard,Electronics,East,R. Kowalski,8,78.19,625.52
+2026-02-13,Mechanical Keyboard,Electronics,South,A. Rao,2,76.94,153.88
+2026-02-13,Ergonomic Chair,Office,North,J. Chen,5,176.39,881.95
+2026-02-14,Monitor 27in,Electronics,East,L. Garcia,5,229.67,1148.35
+2026-02-14,Webcam HD,Electronics,Central,A. Rao,12,43.52,522.24
+2026-02-15,Notebook Set,Stationery,Central,L. Garcia,8,12.93,103.44
+2026-02-16,Laptop Stand,Office,West,M. Okafor,8,29.81,238.48
+2026-02-16,Backpack,Accessories,Central,S. Patel,8,52.72,421.76
+2026-02-16,Whiteboard,Office,North,J. Chen,10,58.86,588.6
+2026-02-16,Backpack,Accessories,West,A. Rao,9,51.64,464.76
+2026-02-16,Monitor 27in,Electronics,Central,T. Nguyen,9,210.39,1893.51
+2026-02-16,Notebook Set,Stationery,South,J. Chen,7,12.61,88.27
+2026-02-16,Notebook Set,Stationery,North,S. Patel,1,13.41,13.41
+2026-02-17,Backpack,Accessories,West,S. Patel,4,53.55,214.2
+2026-02-17,Mechanical Keyboard,Electronics,North,S. Patel,11,81.85,900.35
+2026-02-17,Desk Lamp,Office,South,J. Chen,4,23.23,92.92
+2026-02-18,Pen Pack (12ct),Stationery,South,R. Kowalski,9,8.4,75.6
+2026-02-19,Notebook Set,Stationery,East,T. Nguyen,1,12.89,12.89
+2026-02-19,Wireless Mouse,Electronics,South,T. Nguyen,7,18.92,132.44
+2026-02-20,Mechanical Keyboard,Electronics,West,L. Garcia,5,80.57,402.85
+2026-02-20,Notebook Set,Stationery,West,L. Garcia,12,13.26,159.12
+2026-02-20,Pen Pack (12ct),Stationery,North,R. Kowalski,11,8.59,94.49
+2026-02-22,Noise-Cancelling Headphones,Electronics,East,A. Rao,1,139.1,139.1
+2026-02-22,Notebook Set,Stationery,North,S. Patel,9,13.56,122.04
+2026-02-23,Backpack,Accessories,West,L. Garcia,1,54.61,54.61
+2026-02-24,Whiteboard,Office,South,L. Garcia,5,61.17,305.85
+2026-02-25,Backpack,Accessories,Central,A. Rao,3,57.6,172.8
+2026-02-26,Laptop Stand,Office,West,M. Okafor,4,30.77,123.08
+2026-02-26,Ergonomic Chair,Office,North,R. Kowalski,7,182.07,1274.49
+2026-02-27,Whiteboard,Office,West,S. Patel,3,61.11,183.33
+2026-02-28,Laptop Stand,Office,South,A. Rao,8,30.74,245.92
+2026-02-28,Monitor 27in,Electronics,North,M. Okafor,12,207.24,2486.88
+2026-02-28,Desk Lamp,Office,Central,L. Garcia,11,25.53,280.83
+2026-03-01,Desk Organizer,Stationery,North,S. Patel,1,15.48,15.48
+2026-03-02,Webcam HD,Electronics,Central,A. Rao,9,42.32,380.88
+2026-03-02,Wireless Mouse,Electronics,West,R. Kowalski,6,19.17,115.02
+2026-03-02,Mechanical Keyboard,Electronics,North,L. Garcia,2,77.76,155.52
+2026-03-02,Ergonomic Chair,Office,West,J. Chen,4,174.05,696.2
+2026-03-03,Desk Organizer,Stationery,North,S. Patel,7,15.6,109.2
+2026-03-03,Ergonomic Chair,Office,East,M. Okafor,9,196.82,1771.38
+2026-03-03,Backpack,Accessories,South,S. Patel,4,55.56,222.24
+2026-03-05,Laptop Stand,Office,East,J. Chen,4,28.68,114.72
+2026-03-06,Desk Organizer,Stationery,Central,R. Kowalski,2,16.74,33.48
+2026-03-06,Laptop Stand,Office,South,A. Rao,4,31.49,125.96
+2026-03-07,USB-C Hub,Electronics,North,L. Garcia,4,33.07,132.28
+2026-03-07,Laptop Stand,Office,North,S. Patel,5,29.29,146.45
+2026-03-07,Wireless Mouse,Electronics,West,A. Rao,1,19.77,19.77
+2026-03-07,Ergonomic Chair,Office,North,T. Nguyen,10,173.94,1739.4
+2026-03-08,Wireless Mouse,Electronics,East,J. Chen,2,20.81,41.62
+2026-03-08,Desk Lamp,Office,West,R. Kowalski,1,23.29,23.29
+2026-03-08,Mechanical Keyboard,Electronics,West,T. Nguyen,7,83.58,585.06
+2026-03-08,Whiteboard,Office,West,J. Chen,11,60.96,670.56
+2026-03-09,Mechanical Keyboard,Electronics,West,S. Patel,1,79.56,79.56
+2026-03-10,Noise-Cancelling Headphones,Electronics,West,T. Nguyen,2,149.65,299.3
+2026-03-11,Standing Desk,Office,West,S. Patel,11,343.39,3777.29
+2026-03-12,Desk Organizer,Stationery,South,L. Garcia,5,16.32,81.6
+2026-03-12,Whiteboard,Office,West,L. Garcia,7,56.56,395.92
+2026-03-12,Noise-Cancelling Headphones,Electronics,West,R. Kowalski,2,153.64,307.28
+2026-03-13,Pen Pack (12ct),Stationery,South,M. Okafor,8,8.66,69.28
+2026-03-13,Notebook Set,Stationery,Central,L. Garcia,9,11.98,107.82
+2026-03-13,Pen Pack (12ct),Stationery,North,M. Okafor,10,7.9,79.0
+2026-03-14,USB-C Hub,Electronics,West,A. Rao,6,36.21,217.26
+2026-03-15,Backpack,Accessories,Central,J. Chen,1,56.53,56.53
+2026-03-15,Backpack,Accessories,North,T. Nguyen,12,56.09,673.08
+2026-03-15,Desk Lamp,Office,Central,M. Okafor,4,25.64,102.56
+2026-03-15,Desk Organizer,Stationery,South,A. Rao,12,16.11,193.32
+2026-03-16,Notebook Set,Stationery,Central,S. Patel,1,12.9,12.9
+2026-03-16,Noise-Cancelling Headphones,Electronics,North,M. Okafor,5,141.75,708.75
+2026-03-17,Pen Pack (12ct),Stationery,West,R. Kowalski,6,7.83,46.98
+2026-03-17,Desk Organizer,Stationery,Central,M. Okafor,9,15.82,142.38
+2026-03-18,Noise-Cancelling Headphones,Electronics,North,J. Chen,2,152.73,305.46
+2026-03-18,Whiteboard,Office,East,R. Kowalski,3,61.93,185.79
+2026-03-18,Standing Desk,Office,North,J. Chen,9,322.91,2906.19
+2026-03-19,Laptop Stand,Office,South,J. Chen,6,28.96,173.76
+2026-03-19,Noise-Cancelling Headphones,Electronics,Central,S. Patel,1,146.83,146.83
+2026-03-19,Mechanical Keyboard,Electronics,Central,R. Kowalski,10,74.78,747.8
+2026-03-21,Pen Pack (12ct),Stationery,North,R. Kowalski,11,8.5,93.5
+2026-03-21,Desk Organizer,Stationery,Central,S. Patel,1,16.08,16.08
+2026-03-21,USB-C Hub,Electronics,East,J. Chen,6,35.92,215.52
+2026-03-21,Whiteboard,Office,East,S. Patel,5,60.61,303.05
+2026-03-22,Noise-Cancelling Headphones,Electronics,North,M. Okafor,2,142.82,285.64
+2026-03-22,Desk Organizer,Stationery,South,M. Okafor,2,15.3,30.6
+2026-03-23,Backpack,Accessories,East,J. Chen,5,56.64,283.2
+2026-03-23,Webcam HD,Electronics,South,S. Patel,10,45.42,454.2
+2026-03-24,Noise-Cancelling Headphones,Electronics,West,A. Rao,11,142.66,1569.26
+2026-03-24,USB-C Hub,Electronics,South,M. Okafor,11,33.45,367.95
+2026-03-26,Notebook Set,Stationery,South,M. Okafor,5,13.61,68.05
+2026-03-26,Mechanical Keyboard,Electronics,East,J. Chen,7,82.64,578.48
+2026-03-26,Mechanical Keyboard,Electronics,Central,T. Nguyen,5,81.0,405.0
+2026-03-27,Pen Pack (12ct),Stationery,West,L. Garcia,5,7.87,39.35
+2026-03-27,Wireless Mouse,Electronics,Central,J. Chen,11,19.27,211.97
+2026-03-28,USB-C Hub,Electronics,North,R. Kowalski,12,36.13,433.56
+2026-03-29,Standing Desk,Office,South,J. Chen,10,352.01,3520.1
+2026-03-29,Laptop Stand,Office,East,J. Chen,7,29.23,204.61
+2026-03-29,USB-C Hub,Electronics,South,M. Okafor,7,32.83,229.81
+2026-03-29,Notebook Set,Stationery,South,S. Patel,1,12.98,12.98
+2026-03-30,Ergonomic Chair,Office,East,L. Garcia,9,182.58,1643.22
+2026-03-30,Standing Desk,Office,East,J. Chen,4,332.31,1329.24
+2026-03-31,Laptop Stand,Office,West,R. Kowalski,5,31.36,156.8
+2026-03-31,Mechanical Keyboard,Electronics,Central,L. Garcia,9,80.26,722.34
+2026-03-31,Pen Pack (12ct),Stationery,East,L. Garcia,6,8.16,48.96
+2026-03-31,Standing Desk,Office,South,S. Patel,4,365.0,1460.0
+2026-04-01,Mechanical Keyboard,Electronics,East,L. Garcia,8,77.42,619.36
+2026-04-01,USB-C Hub,Electronics,Central,S. Patel,3,33.21,99.63
+2026-04-01,Notebook Set,Stationery,North,R. Kowalski,11,13.49,148.39
+2026-04-02,Pen Pack (12ct),Stationery,South,M. Okafor,12,8.86,106.32
+2026-04-02,Monitor 27in,Electronics,Central,M. Okafor,8,215.69,1725.52
+2026-04-03,USB-C Hub,Electronics,Central,L. Garcia,12,35.94,431.28
+2026-04-03,Backpack,Accessories,East,R. Kowalski,6,54.39,326.34
+2026-04-03,Desk Lamp,Office,North,J. Chen,3,23.35,70.05
+2026-04-03,Ergonomic Chair,Office,South,R. Kowalski,7,192.45,1347.15
+2026-04-04,Wireless Mouse,Electronics,North,L. Garcia,12,19.21,230.52
+2026-04-04,Desk Lamp,Office,South,R. Kowalski,5,25.76,128.8
+2026-04-04,Pen Pack (12ct),Stationery,North,R. Kowalski,1,8.4,8.4
+2026-04-05,Standing Desk,Office,South,T. Nguyen,8,363.4,2907.2
+2026-04-06,Monitor 27in,Electronics,West,A. Rao,4,206.7,826.8
+2026-04-07,Noise-Cancelling Headphones,Electronics,West,S. Patel,3,152.49,457.47
+2026-04-08,Mechanical Keyboard,Electronics,Central,R. Kowalski,1,80.37,80.37
+2026-04-08,USB-C Hub,Electronics,West,A. Rao,5,33.7,168.5
+2026-04-08,Backpack,Accessories,South,R. Kowalski,8,56.0,448.0
+2026-04-09,Wireless Mouse,Electronics,South,R. Kowalski,9,19.45,175.05
+2026-04-09,Pen Pack (12ct),Stationery,South,S. Patel,10,8.02,80.2
+2026-04-10,USB-C Hub,Electronics,South,T. Nguyen,5,33.0,165.0
+2026-04-10,Laptop Stand,Office,South,M. Okafor,10,28.43,284.3
+2026-04-10,Backpack,Accessories,West,M. Okafor,10,54.73,547.3
+2026-04-10,Notebook Set,Stationery,East,R. Kowalski,10,13.17,131.7
+2026-04-11,Monitor 27in,Electronics,West,S. Patel,4,222.14,888.56
+2026-04-11,Ergonomic Chair,Office,Central,J. Chen,2,192.62,385.24
+2026-04-12,Ergonomic Chair,Office,North,M. Okafor,2,193.31,386.62
+2026-04-13,Backpack,Accessories,South,J. Chen,7,57.55,402.85
+2026-04-13,Standing Desk,Office,South,T. Nguyen,11,357.0,3927.0
+2026-04-14,Ergonomic Chair,Office,East,R. Kowalski,11,176.88,1945.68
+2026-04-15,Monitor 27in,Electronics,Central,T. Nguyen,10,215.23,2152.3
+2026-04-15,Wireless Mouse,Electronics,Central,M. Okafor,1,18.6,18.6
+2026-04-15,Desk Organizer,Stationery,North,M. Okafor,4,16.25,65.0
+2026-04-15,Pen Pack (12ct),Stationery,East,A. Rao,1,8.02,8.02
+2026-04-15,Pen Pack (12ct),Stationery,East,R. Kowalski,11,8.53,93.83
+2026-04-15,Monitor 27in,Electronics,South,S. Patel,5,223.54,1117.7
+2026-04-16,Desk Organizer,Stationery,North,A. Rao,8,16.35,130.8
+2026-04-17,USB-C Hub,Electronics,North,L. Garcia,6,32.45,194.7
+2026-04-18,Backpack,Accessories,West,T. Nguyen,5,53.73,268.65
+2026-04-19,Pen Pack (12ct),Stationery,West,L. Garcia,4,8.18,32.72
+2026-04-20,Laptop Stand,Office,North,J. Chen,9,30.47,274.23
+2026-04-20,Wireless Mouse,Electronics,South,A. Rao,5,20.09,100.45
+2026-04-21,Notebook Set,Stationery,East,L. Garcia,1,13.64,13.64
+2026-04-22,Notebook Set,Stationery,South,M. Okafor,11,13.33,146.63
+2026-04-25,Pen Pack (12ct),Stationery,East,T. Nguyen,3,8.83,26.49
+2026-04-25,Ergonomic Chair,Office,West,L. Garcia,1,175.12,175.12
+2026-04-25,Desk Lamp,Office,North,L. Garcia,12,25.82,309.84
+2026-04-26,Standing Desk,Office,South,J. Chen,10,339.2,3392.0
+2026-04-26,Whiteboard,Office,Central,S. Patel,1,61.87,61.87
+2026-04-27,Whiteboard,Office,West,T. Nguyen,12,56.4,676.8
+2026-04-29,Standing Desk,Office,South,J. Chen,1,322.43,322.43
+2026-05-02,Monitor 27in,Electronics,Central,S. Patel,10,208.85,2088.5
+2026-05-02,Standing Desk,Office,Central,R. Kowalski,3,328.44,985.32
+2026-05-02,USB-C Hub,Electronics,South,S. Patel,10,33.46,334.6
+2026-05-03,Wireless Mouse,Electronics,North,M. Okafor,11,20.07,220.77
+2026-05-04,Desk Lamp,Office,Central,J. Chen,6,23.33,139.98
+2026-05-06,Standing Desk,Office,North,R. Kowalski,2,357.06,714.12
+2026-05-07,Webcam HD,Electronics,Central,J. Chen,2,43.65,87.3
+2026-05-07,Whiteboard,Office,South,M. Okafor,12,56.08,672.96
+2026-05-07,Noise-Cancelling Headphones,Electronics,Central,A. Rao,7,143.32,1003.24
+2026-05-07,Webcam HD,Electronics,East,T. Nguyen,4,45.77,183.08
+2026-05-09,Laptop Stand,Office,West,T. Nguyen,11,27.84,306.24
+2026-05-09,Mechanical Keyboard,Electronics,West,M. Okafor,3,83.73,251.19
+2026-05-09,Desk Organizer,Stationery,West,L. Garcia,11,16.58,182.38
+2026-05-11,Notebook Set,Stationery,East,A. Rao,7,13.59,95.13
+2026-05-12,Wireless Mouse,Electronics,South,R. Kowalski,2,18.44,36.88
+2026-05-12,Standing Desk,Office,South,R. Kowalski,4,364.76,1459.04
+2026-05-12,USB-C Hub,Electronics,North,L. Garcia,4,35.39,141.56
+2026-05-12,Pen Pack (12ct),Stationery,North,A. Rao,8,8.77,70.16
+2026-05-13,Pen Pack (12ct),Stationery,West,T. Nguyen,11,8.85,97.35
+2026-05-13,Desk Lamp,Office,North,M. Okafor,4,25.31,101.24
+2026-05-14,Mechanical Keyboard,Electronics,Central,L. Garcia,7,80.43,563.01
+2026-05-17,Whiteboard,Office,North,L. Garcia,8,61.99,495.92
+2026-05-18,Notebook Set,Stationery,North,A. Rao,6,12.93,77.58
+2026-05-18,USB-C Hub,Electronics,North,S. Patel,11,33.63,369.93
+2026-05-18,Laptop Stand,Office,East,R. Kowalski,2,30.31,60.62
+2026-05-18,Webcam HD,Electronics,East,S. Patel,5,45.16,225.8
+2026-05-19,Pen Pack (12ct),Stationery,Central,M. Okafor,1,7.99,7.99
+2026-05-19,Whiteboard,Office,West,J. Chen,10,61.23,612.3
+2026-05-21,Desk Lamp,Office,East,L. Garcia,8,24.58,196.64
+2026-05-22,USB-C Hub,Electronics,South,S. Patel,9,35.01,315.09
+2026-05-22,Notebook Set,Stationery,East,J. Chen,6,13.41,80.46
+2026-05-22,Webcam HD,Electronics,East,L. Garcia,5,42.13,210.65
+2026-05-22,Webcam HD,Electronics,South,L. Garcia,12,46.78,561.36
+2026-05-24,Mechanical Keyboard,Electronics,South,J. Chen,1,81.3,81.3
+2026-05-24,Webcam HD,Electronics,East,R. Kowalski,10,42.56,425.6
+2026-05-24,Standing Desk,Office,North,M. Okafor,5,326.31,1631.55
+2026-05-24,Monitor 27in,Electronics,North,R. Kowalski,10,215.46,2154.6
+2026-05-24,Pen Pack (12ct),Stationery,Central,J. Chen,7,8.26,57.82
+2026-05-24,Ergonomic Chair,Office,West,L. Garcia,10,183.43,1834.3
+2026-05-25,Webcam HD,Electronics,Central,M. Okafor,7,45.38,317.66
+2026-05-25,Noise-Cancelling Headphones,Electronics,North,T. Nguyen,6,148.8,892.8
+2026-05-26,USB-C Hub,Electronics,West,T. Nguyen,11,33.82,372.02
+2026-05-27,Desk Organizer,Stationery,Central,S. Patel,2,15.99,31.98
+2026-05-28,Mechanical Keyboard,Electronics,North,L. Garcia,8,82.4,659.2
+2026-05-29,Ergonomic Chair,Office,East,R. Kowalski,3,177.26,531.78
+2026-05-30,Laptop Stand,Office,North,S. Patel,10,29.21,292.1
+2026-05-31,Webcam HD,Electronics,Central,M. Okafor,1,45.31,45.31
+2026-05-31,Pen Pack (12ct),Stationery,North,R. Kowalski,8,8.14,65.12
+2026-05-31,Desk Organizer,Stationery,Central,S. Patel,6,14.96,89.76
+2026-06-01,Ergonomic Chair,Office,South,L. Garcia,8,184.73,1477.84
+2026-06-01,Pen Pack (12ct),Stationery,South,S. Patel,9,8.62,77.58
+2026-06-01,Mechanical Keyboard,Electronics,West,S. Patel,3,83.48,250.44
+2026-06-01,USB-C Hub,Electronics,South,J. Chen,12,35.62,427.44
+2026-06-01,Mechanical Keyboard,Electronics,South,S. Patel,12,74.58,894.96
+2026-06-01,Standing Desk,Office,West,T. Nguyen,4,335.68,1342.72
+2026-06-02,Backpack,Accessories,East,A. Rao,10,56.83,568.3
+2026-06-02,Whiteboard,Office,South,T. Nguyen,3,56.12,168.36
+2026-06-03,Standing Desk,Office,North,L. Garcia,5,321.45,1607.25
+2026-06-03,Pen Pack (12ct),Stationery,North,M. Okafor,3,8.51,25.53
+2026-06-03,Webcam HD,Electronics,North,A. Rao,5,44.08,220.4
+2026-06-04,Laptop Stand,Office,South,R. Kowalski,5,31.43,157.15
+2026-06-04,Desk Lamp,Office,West,J. Chen,5,24.44,122.2
+2026-06-04,Standing Desk,Office,North,J. Chen,10,355.84,3558.4
+2026-06-05,Mechanical Keyboard,Electronics,North,T. Nguyen,3,76.34,229.02
+2026-06-05,Desk Organizer,Stationery,East,L. Garcia,2,16.21,32.42
+2026-06-05,Notebook Set,Stationery,Central,M. Okafor,6,12.75,76.5
+2026-06-05,Monitor 27in,Electronics,West,A. Rao,11,230.44,2534.84
+2026-06-05,Laptop Stand,Office,North,A. Rao,11,30.08,330.88
+2026-06-05,Standing Desk,Office,North,M. Okafor,3,348.08,1044.24
+2026-06-05,Noise-Cancelling Headphones,Electronics,South,S. Patel,9,145.34,1308.06
+2026-06-06,Monitor 27in,Electronics,North,M. Okafor,7,227.22,1590.54
+2026-06-07,Mechanical Keyboard,Electronics,West,T. Nguyen,8,76.78,614.24
+2026-06-08,Wireless Mouse,Electronics,South,A. Rao,1,19.46,19.46
+2026-06-09,Pen Pack (12ct),Stationery,South,A. Rao,7,8.22,57.54
+2026-06-09,Standing Desk,Office,West,S. Patel,9,335.54,3019.86
+2026-06-09,Webcam HD,Electronics,East,M. Okafor,4,44.2,176.8
+2026-06-10,Whiteboard,Office,North,S. Patel,1,57.1,57.1
+2026-06-10,Whiteboard,Office,Central,A. Rao,5,62.36,311.8
+2026-06-10,USB-C Hub,Electronics,East,A. Rao,6,32.27,193.62
+2026-06-10,Backpack,Accessories,Central,A. Rao,1,51.87,51.87
+2026-06-11,Pen Pack (12ct),Stationery,East,A. Rao,9,7.85,70.65
+2026-06-11,Mechanical Keyboard,Electronics,West,S. Patel,5,78.2,391.0
+2026-06-11,Whiteboard,Office,Central,A. Rao,2,56.97,113.94
+2026-06-12,Webcam HD,Electronics,East,L. Garcia,3,41.83,125.49
+2026-06-13,Standing Desk,Office,East,T. Nguyen,9,343.57,3092.13
+2026-06-14,Laptop Stand,Office,North,J. Chen,1,29.82,29.82
+2026-06-14,Monitor 27in,Electronics,Central,J. Chen,3,202.54,607.62
+2026-06-15,Desk Organizer,Stationery,North,L. Garcia,6,16.1,96.6
+2026-06-15,Monitor 27in,Electronics,West,T. Nguyen,9,203.16,1828.44
+2026-06-16,Notebook Set,Stationery,Central,R. Kowalski,2,13.3,26.6
+2026-06-16,Backpack,Accessories,West,L. Garcia,9,51.26,461.34
+2026-06-16,Desk Organizer,Stationery,North,A. Rao,2,16.07,32.14
+2026-06-17,Laptop Stand,Office,Central,T. Nguyen,5,30.66,153.3
+2026-06-18,Wireless Mouse,Electronics,West,S. Patel,3,19.53,58.59
+2026-06-18,Whiteboard,Office,East,A. Rao,2,59.1,118.2
+2026-06-19,Laptop Stand,Office,East,S. Patel,12,28.81,345.72
+2026-06-19,Ergonomic Chair,Office,South,R. Kowalski,4,184.77,739.08
+2026-06-19,Noise-Cancelling Headphones,Electronics,East,L. Garcia,6,146.71,880.26
+2026-06-19,Wireless Mouse,Electronics,South,L. Garcia,11,20.67,227.37
